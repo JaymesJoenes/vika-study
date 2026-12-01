@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English: конспект до заліку</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#f5f6fb;--card:#fff;--ink:#1c2340;--mut:#5c6584;--line:#dfe3f1;--v:#5b3fd9;--vs:#ece8ff;--ok:#12906a;--no:#d6405a;--am:#c98a0a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12152a;--card:#1c2040;--ink:#eef0ff;--mut:#a3aad0;--line:#2e3563;--v:#a493ff;--vs:#2a2660;--ok:#3ed1a0;--no:#ff7a92;--am:#f5c04a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12152a;--card:#1c2040;--ink:#eef0ff;--mut:#a3aad0;--line:#2e3563;--v:#a493ff;--vs:#2a2660;--ok:#3ed1a0;--no:#ff7a92;--am:#f5c04a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Onest,system-ui,sans-serif}
+header{padding:28px 18px 8px;max-width:760px;margin:auto}
+h1{font-size:clamp(26px,6vw,38px);margin:0;font-weight:800;letter-spacing:-.5px}
+header p{margin:4px 0 0;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:10px 18px;max-width:760px;margin:auto;scrollbar-width:none}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:7px 14px;font:600 14px Onest,sans-serif;cursor:pointer;transition:.2s}
+nav button.on{background:var(--v);border-color:var(--v);color:#fff}
+main{max-width:760px;margin:auto;padding:6px 18px 60px}
+section{display:none}
+section.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+h2{font-size:24px;margin:14px 0 4px}
+h3{font-size:17px;margin:22px 0 8px}
+.c{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--v);border-radius:10px;padding:12px 14px;margin:10px 0}
+.c b.k{display:block;font-size:18px;color:var(--v)}
+.c i{display:block;color:var(--mut);font-style:normal;font-size:15px}
+.c.g{border-left-color:var(--ok)}.c.g b.k{color:var(--ok)}
+.c.r{border-left-color:var(--no)}.c.r b.k{color:var(--no)}
+.c.a{border-left-color:var(--am)}.c.a b.k{color:var(--am)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.btns button,.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 12px;font:600 14px Onest,sans-serif;cursor:pointer;transition:.2s}
+.btns button.on{background:var(--vs);border-color:var(--v);color:var(--v)}
+.btns button:focus-visible,nav button:focus-visible,.fc:focus-visible{outline:3px solid var(--v);outline-offset:2px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:10px 0;min-height:96px}
+.box .fx{animation:in .3s ease}
+.big{font-size:20px;font-weight:800}
+.ok{color:var(--ok)}.no{color:var(--no)}.mut{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.chip{cursor:default;font-weight:400;font-size:14px}
+.chip b{color:var(--v)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+td,th{border-bottom:1px solid var(--line);padding:7px 6px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}
+.arr{display:inline-block;font-size:28px;transition:transform .5s}
+.arr.spin{animation:sp 1.2s ease infinite}
+@keyframes sp{50%{transform:rotate(-360deg) scale(1.2)}}
+input[type=range]{width:100%;accent-color:var(--v)}
+.meter{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--no),var(--am),var(--ok))}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-top:10px}
+.fc{perspective:700px;height:92px;cursor:pointer;border-radius:12px}
+.fc div{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.f div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 12px;border-radius:12px;backface-visibility:hidden;border:1px solid var(--line);background:var(--card);font-weight:600}
+.fc span+span{transform:rotateY(180deg);background:var(--v);color:#fff;border-color:var(--v)}
+.how{background:var(--vs);border-radius:12px;padding:12px 16px;margin:12px 0}.how p{margin:0 0 6px}.how ol{margin:6px 0 0;padding-left:20px}.how li{margin:4px 0}.how b{color:var(--v)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1>English: конспект до заліку</h1><p>Тисни на кнопки й картки: пояснення оживають.</p></header>
+<nav id="nav"></nav>
+<main>
+
+<section>
+<h2>Modals: обов’язок, заборона, порада</h2>
+<div class="how"><p><b>Про що це.</b> Модальні дієслова (must, have to, should…) показують ставлення до дії: вона обов’язкова, заборонена, зайва чи просто бажана. Після них завжди йде дієслово в початковій формі <b>без to</b>: <i>must go</i>, а не <i>must to go</i>.</p><b>Як обрати. Став собі питання по черзі:</b><ol><li>Це <b>заборонено</b>? → <b>mustn’t</b> або <b>be not allowed to</b>.</li><li>Це <b>обов’язково</b>? Правило задав хтось інший (диригент, вуз) → <b>have to</b>. Рішення моє або це офіційна табличка → <b>must</b>.</li><li>Це <b>необов’язково</b>, можна й так, і так? → <b>don’t have to</b>.</li><li>Це лише <b>добра порада</b>? → <b>should / ought to</b>.</li></ol><p style="margin-top:8px">Приклад: <i>We have to arrive at 9</i> (так вирішив диригент). <i>We mustn’t be late</i> (запізнюватися не можна). <i>You should eat before the concert</i> (порада).</p></div>
+<div class="c"><b class="k">have to + V1</b>Зовнішнє правило: диригент, університет, адміністрація.<i>Orchestra members have to wear black for gala concerts.</i></div>
+<div class="c"><b class="k">must + V1</b>Рішення «зсередини» або офіційна табличка.<i>I must practise my Bach solo today. / All performers must present their IDs.</i></div>
+<h3>Головна пастка: don’t have to ≠ mustn’t</h3>
+<div class="btns" id="m1"><button data-k="a">don’t have to</button><button data-k="b">mustn’t</button></div>
+<div class="box" id="m1o"><span class="mut">Обери одну з форм.</span></div>
+<div class="c r"><b class="k">be not allowed to</b>Немає дозволу, формальне правило.<i>Audience members are not allowed to use flash photography.</i></div>
+<div class="c a"><b class="k">should / ought to + V1</b>Не правило, а добра порада (ought to formal).<i>You should warm up your wrists. / Students ought to check intonation with a tuner.</i></div>
+</section>
+
+<section>
+<h2>Reflexive pronouns: «себе»</h2>
+<div class="how"><p><b>Про що це.</b> Це слова на <b>-self / -selves</b> (myself, herself, themselves). Вони означають <b>«себе»</b> або <b>«сам»</b>. Вони потрібні, коли дію виконує і отримує одна й та сама особа: <i>She hurt herself.</i></p><b>Коли вживати:</b><ol><li>Діяч і об’єкт — <b>одна людина</b>: <i>He introduced himself.</i></li><li>Після прийменника про самого себе: <i>He is proud of himself.</i></li><li>Для підсилення («особисто я»): <i>I myself saw it.</i> Тут можна й без нього.</li></ol><p style="margin-top:8px"><b>Швидкий тест:</b> хто діє і на кого спрямована дія? Одна людина → reflexive. Різні люди → звичайний займенник (him, her, them). Не став reflexive замість підмета: <i>Myself went</i> ✖, <i>I went</i> ✔.</p></div>
+<div class="grid" id="rf0"></div>
+<h3>Правило: хто діє і на кого?</h3>
+<div class="btns" id="r1"><button data-k="a">She called him</button><button data-k="b">She called herself</button></div>
+<div class="box" id="r1o"><span class="mut">Обери речення.</span></div>
+<h3>myself vs by myself vs for myself</h3>
+<div class="c"><b class="k">I did it myself.</b>Я сам, особисто.</div>
+<div class="c g"><b class="k">I did it by myself.</b>Самостійно, без допомоги.</div>
+<div class="c a"><b class="k">I did it for myself.</b>Для себе.</div>
+<h3>themselves чи each other?</h3>
+<div class="btns" id="r2"><button data-k="a">themselves</button><button data-k="b">each other</button></div>
+<div class="box" id="r2o"><span class="mut">Обери форму.</span></div>
+<h3>Дієслова + reflexive</h3>
+<div class="grid" id="rf3"></div>
+<h3>Сталі вирази</h3>
+<div class="wrap"><table><tr><td><b>see for yourself</b></td><td>самому переконатися</td></tr><tr><td><b>keep it to yourself</b></td><td>тримати при собі</td></tr><tr><td><b>in itself</b></td><td>саме по собі</td></tr><tr><td><b>by itself</b></td><td>само по собі, самостійно</td></tr><tr><td><b>between ourselves</b></td><td>між нами</td></tr><tr><td><b>among ourselves</b></td><td>між собою</td></tr><tr><td><b>make yourself heard</b></td><td>зробити так, щоб почули</td></tr><tr><td><b>be beside yourself</b></td><td>бути надзвичайно схвильованим</td></tr></table></div>
+<h3>Типові помилки</h3>
+<div class="c r"><i><span class="no">Myself went home.</span> → <span class="ok">I went home.</span></i><i><span class="no">John and myself went.</span> → <span class="ok">John and I went.</span></i><i><span class="no">He looked at him in the mirror.</span> → <span class="ok">…at himself…</span></i><i><span class="no">I enjoyed.</span> → <span class="ok">I enjoyed myself.</span></i><i><span class="no">I washed myself my hands.</span> → <span class="ok">I washed my hands.</span></i></div>
+</section>
+
+<section>
+<h2>Past tenses</h2>
+<div class="how"><p><b>Про що це.</b> Чотири минулі часи показують, <b>що сталося раніше</b>, <b>що тривало</b> і <b>що було фоном</b>. Різниця не в тому, «давно» чи «недавно», а в порядку й характері подій.</p><b>Як обрати. Питай себе:</b><ol><li>Дія просто сталася й закінчилась (є <i>yesterday, ago, in 2019</i>)? → <b>Past Simple</b>.</li><li>Дія була <b>в процесі</b> в певний момент або її щось перервало? → <b>Past Continuous</b>.</li><li>Одна минула подія сталася <b>раніше за іншу</b> минулу? → <b>Past Perfect</b> (для тієї, що була першою).</li><li>Те саме, але важливо, <b>як довго</b> це тривало (<i>for, since</i>)? → <b>Past Perfect Continuous</b>.</li></ol><p style="margin-top:8px">Усе разом: <i>When the conductor <b>walked</b> in</i> (Simple), <i>the orchestra <b>was warming up</b></i> (Continuous). <i>They <b>had arrived</b> an hour earlier</i> (Perfect: це було ще раніше).</p></div>
+<div class="btns" id="p1"></div>
+<div class="box" id="p1o"></div>
+<div class="c"><b class="k">Порівняй</b><i>She had practised for five hours. = факт, результат.</i><i>She had been practising for five hours. = процес і його тривалість.</i></div>
+</section>
+
+<section>
+<h2>Past and present habits</h2>
+<div class="how"><p><b>Про що це.</b> Як сказати «я зазвичай…», «раніше я…» і «я звик…». Для кожного відтінку є своя конструкція.</p><b>Як обрати:</b><ol><li>Було раніше, <b>тепер уже ні</b> → <b>used to</b> (підходить і для дій, і для станів).</li><li>Регулярна <b>дія</b> в минулому, згадуєш із ностальгією → <b>would</b>. Зі станами (be, have, like, live) — <b>ніколи</b>.</li><li>Зараз <b>дратує</b> → <b>is always + V-ing</b>.</li><li>Я вже звик → <b>be used to + V-ing</b>. Я звикаю → <b>get used to + V-ing</b>.</li></ol><p style="margin-top:8px"><b>Головна пастка:</b> <i>I used to get up late</i> (раніше вставав пізно) ≠ <i>I’m used to getting up early</i> (звик вставати рано). Після <b>used to</b> — V1, після <b>be used to</b> — V-ing.</p></div>
+<h3>Тепер</h3>
+<div class="c"><b class="k">Present Simple</b>Звички й стани. <i>I usually drink coffee in the morning.</i></div>
+<div class="c r"><b class="k">is always + V-ing</b>Дратівлива звичка. <i>He is always leaving his keys on the table!</i></div>
+<div class="c"><b class="k">will + V1</b>Характерна поведінка. <i>She will spend hours reading in the park.</i></div>
+<div class="c g"><b class="k">be used to / get used to + V-ing</b>be = звик (стан), get = звикаю (процес). <i>I am used to waking up early. / I am getting used to my schedule.</i></div>
+<h3>Колись</h3>
+<div class="c"><b class="k">Past Simple</b>Одноразові події, звички, стани. <i>We visited our grandparents every summer.</i></div>
+<div class="c a"><b class="k">used to + V1</b>Раніше було, тепер ні. Дії І стани. <i>I used to have long hair.</i></div>
+<div class="c g"><b class="k">would + V1</b>Повторювані дії. НЕ зі станами (be, have, like, know, live, love).</div>
+<h3>Спробуй: would чи ні?</h3>
+<div class="btns" id="h1"><button data-k="swim|a">swim in the river</button><button data-k="be|s">be a student</button><button data-k="have|s">have long hair</button><button data-k="play|a">play tennis together</button></div>
+<div class="box" id="h1o"><span class="mut">Обери фразу.</span></div>
+</section>
+
+<section>
+<h2>Passive voice</h2>
+<div class="how"><p><b>Про що це.</b> Пасив вживаємо, коли важливо <b>що сталося з об’єктом</b>, а хто це зробив — невідомо, неважливо або й так очевидно: <i>The film was made in 1995.</i> Формула: підмет + <b>BE</b> + <b>V3</b>.</p><b>Як перетворити активне речення на пасивне:</b><ol><li>Те, на що спрямована дія (об’єкт), стає <b>підметом</b>.</li><li>Дієслово: <b>BE у тому самому часі</b> + V3.</li><li>Виконавця, якщо він потрібен, додаємо через <b>by</b>.</li></ol><p style="margin-top:8px"><i>Spielberg <b>directed</b> the film</i> (Past Simple) → <i>The film <b>was directed</b> by Spielberg.</i> Час той самий, змінилася лише форма: was + V3.</p></div>
+<div class="btns" id="v1"></div>
+<div class="box" id="v1o"></div>
+<h3>by і with</h3>
+<div class="c"><b class="k">by</b>виконавець. <i>The film was directed by Christopher Nolan.</i></div>
+<div class="c g"><b class="k">with</b>інструмент. <i>The scene was filmed with a professional camera.</i></div>
+<h3>Особливі конструкції</h3>
+<div class="c a"><b class="k">have / get something done</b>замовили комусь. <i>We had the film edited professionally.</i></div>
+<div class="c"><b class="k">Reporting passive</b><i>It is believed that the actor lives in London.</i><i>The actor is believed to live in London.</i><i>The film is expected to win an award.</i></div>
+</section>
+
+<section>
+<h2>Modals of deduction</h2>
+<div class="how"><p><b>Про що це.</b> Ми робимо <b>висновок або здогад</b> про теперішнє чи минуле на основі фактів, але без 100% певності. Вибір модального залежить від того, наскільки ти впевнений.</p><b>Як обрати:</b><ol><li>Є докази, що <b>так</b>, і ти майже певен → <b>must</b>: <i>He’s wearing a tailcoat. He must be the conductor.</i></li><li>Є докази, що <b>ні</b> → <b>can’t</b>: <i>He can’t be a student, he’s 50.</i></li><li>Не знаєш, <b>можливо так</b> → <b>may / might</b>: <i>She might be at home.</i></li><li>Не певен, що <b>так</b> → <b>may not / might not</b>: <i>He might not remember me.</i></li></ol></div>
+<p>Наскільки ти впевнений? Тягни повзунок.</p>
+<div class="meter"></div>
+<input type="range" id="d1" min="0" max="100" value="95" aria-label="Рівень упевненості">
+<div class="box" id="d1o"></div>
+<div class="c"><b class="k">Запам’ятай</b><i>Після modal: V1 без to. Дія зараз: be + V-ing (They must be studying).</i><i>Негативне припущення: can’t, а не mustn’t.</i><i>Невпевнено «ні»: may not / might not, а не can’t.</i><i>He can’t be her brother. / He might not be at home.</i></div>
+</section>
+
+<section>
+<h2>Словник</h2>
+<p class="mut">Тисни на картку, щоб побачити переклад.</p>
+<div class="btns" id="w1"></div>
+<div class="fgrid" id="w1o"></div>
+</section>
+
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const tabs=['Modals','Reflexive','Past tenses','Habits','Passive','Deduction','Словник'];
+const secs=[...document.querySelectorAll('section')];
+tabs.forEach((t,i)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{secs.forEach((s,j)=>s.classList.toggle('on',i==j));[...$('nav').children].forEach((x,j)=>x.classList.toggle('on',i==j));scrollTo({top:0,behavior:'smooth'})};$('nav').append(b)});
+$('nav').children[0].click();
+function pick(id,fn){const w=$(id);w.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...w.children].forEach(x=>x.classList.toggle('on',x==b));$(id+'o').innerHTML='<div class="fx">'+fn(b.dataset.k)+'</div>'})}
+pick('m1',k=>k=='a'?'<div class="big ok">✔ You don’t have to play from memory.</div>Необов’язково: можна грати й по нотах.':'<div class="big no">✖ You mustn’t play from memory.</div>Заборонено! З нотами грати треба.');
+const pr=[['I','myself'],['you','yourself'],['he','himself'],['she','herself'],['it','itself'],['we','ourselves'],['you (pl.)','yourselves'],['they','themselves'],['one','oneself']];
+$('rf0').innerHTML=pr.map(p=>`<div class="chip">${p[0]} → <b>${p[1]}</b></div>`).join('');
+pick('r1',k=>k=='a'?'<div class="big">She <span class="arr">➜</span> him</div>Підмет ≠ об’єкт → <b>personal pronoun</b>. Це інша людина.':'<div class="big">She <span class="arr spin">↻</span> herself</div>Підмет = об’єкт → <b>reflexive pronoun</b>. Дія повертається до діяча.');
+pick('r2',k=>k=='a'?'<div class="big">A <span class="arr spin">↻</span> A</div><b>They blamed themselves.</b> Кожен звинувачував себе.':'<div class="big">A <span class="arr">⇄</span> B</div><b>They blamed each other.</b> Звинувачували один одного.');
+const vb=[['enjoy yourself','добре провести час'],['behave yourself','поводитися добре'],['help yourself','пригощатися'],['introduce yourself','представитися'],['hurt yourself','поранитися'],['blame yourself','звинувачувати себе'],['control yourself','контролювати себе'],['express yourself','виражати себе'],['prepare yourself','підготуватися'],['teach yourself','навчитися самому'],['pride yourself on','пишатися чимось'],['believe in yourself','вірити в себе']];
+$('rf3').innerHTML=vb.map(v=>`<div class="chip"><b>${v[0]}</b><br>${v[1]}</div>`).join('');
+const pt=[['Past Simple','V2 (було/зробив)','Завершена дія, послідовність подій, конкретний факт.','yesterday, last year, … ago, in 2019, then, one day','She performed beautifully and won the first prize.'],['Past Continuous','was / were + V-ing','Дія у процесі в минулому, фон, її перервала інша дія.','while, as, at 7 p.m. yesterday, all evening','I was practising when my teacher called me. (довша = Continuous, коротша = Simple)'],['Past Perfect','had + V3','Дія, що була раніше за іншу минулу.','already, just, never, before, after, by the time','The concert started after we had finished the rehearsal.'],['Past Perfect Continuous','had been + V-ing','Наголос на тривалості процесу до моменту в минулому.','for, since, all day, how long, by the time','She was exhausted because she had been practising for five hours.']];
+$('p1').innerHTML=pt.map((t,i)=>`<button data-k="${i}">${t[0]}</button>`).join('');
+pick('p1',k=>{const t=pt[k];return `<div class="big">${t[1]}</div><p>${t[2]}</p><p><b>Маркери:</b> ${t[3]}</p><p class="ok"><b>${t[4]}</b></p>`});
+pick('h1',k=>{const[v,t]=k.split('|');return t=='a'?'<div class="big ok">would ✔ used to ✔</div>Повторювана дія: підходять обидва.':'<div class="big no">would ✖ used to ✔</div>Це стан, тому тільки <b>used to</b>.'});
+const ps=[['Present Simple','am/is/are + V3','Films are produced here.'],['Present Continuous','am/is/are being + V3','The film is being shot now.'],['Present Perfect','have/has been + V3','The film has been released.'],['Past Simple','was/were + V3','The film was made in 1995.'],['Past Continuous','was/were being + V3','The scene was being filmed.'],['Past Perfect','had been + V3','The script had been rewritten.'],['Future Simple','will be + V3','The film will be released soon.'],['Future Perfect','will have been + V3','The film will have been completed by June.'],['Modal','modal + be + V3','The scene must be deleted.'],['Modal Perfect','modal + have been + V3','The film might have been stolen.']];
+$('v1').innerHTML=ps.map((t,i)=>`<button data-k="${i}">${t[0]}</button>`).join('');
+pick('v1',k=>{const t=ps[k];return `<div class="big">${t[1]}</div><p class="ok"><b>${t[2]}</b></p>`});
+const dm=[[15,'can’t','Майже впевнений, що НЕ так (≈0–10%).','He can’t be her brother.','no'],[50,'might not / may not','Можливо, що НЕ так.','He might not be at home.','am'],[80,'may / might','Можливо, так (≈30–50%).','She might be at home.','am'],[101,'must','Майже впевнений, що так (≈90–100%).','She must be tired.','ok']];
+function dd(){const v=+$('d1').value,m=dm.find(x=>v<x[0]);$('d1o').innerHTML=`<div class="fx"><div class="big ${m[4]}">${m[1]}</div>${m[2]}<p><b>${m[3]}</b></p></div>`}
+$('d1').oninput=dd;dd();
+const G=[['Телефон і зв’язок','call back|передзвонити;hang up|покласти слухавку;go off|раптово задзвонити, спрацювати;cut off|роз’єднати, перервати зв’язок;put (someone) on hold|поставити на утримання;put (someone) through|з’єднати з іншою людиною;pick up|підняти слухавку;dial a number|набирати номер;engaged / busy line|зайнята лінія;missed call|пропущений виклик;reach someone|додзвонитися;bad reception / signal|поганий зв’язок;run out of battery|розряджатися'],['Манери й бронювання','manners|манери;impose|нав’язувати;perpetuity|назавжди, безстроково;overloaded|перевантажений;make fun of somebody|насміхатися з когось;honour a reservation|дотриматися бронювання;cancel a reservation|скасувати бронювання;as far in advance as possible|якомога заздалегідь'],['Талант і кар’єра','a gifted musician|обдарований музикант;natural ability|природні здібності;exceptional talent|винятковий талант;musical talent|музичний талант;achieve your potential|реалізувати потенціал;overcome obstacles|подолати перешкоди;face difficulties|стикатися з труднощами;pursue a career|будувати кар’єру;follow your passion|йти за покликанням;make a difference|змінювати ситуацію;serve as a role model|бути прикладом;gain recognition|здобути визнання;achieve success|досягти успіху;reach your full potential|повністю реалізувати потенціал'],['Музична практика','pick up (words/phrases)|підхоплювати на льоту;reach out to someone|вийти на зв’язок;feedback|зворотний зв’язок, відгук;on the spot|одразу, без підготовки;stage fright / performance anxiety|страх сцени;sight-reading|читання з аркуша;practice routine / rehearsal process|репетиційний процес;acoustic storytelling|передача сюжету й емоцій через звук;master a piece / passage|опанувати складний фрагмент'],['Виклики й результат','push yourself to the limit|доводити себе до межі;rise to the challenge|прийняти виклик;perform under pressure|виступати під тиском;maintain peak performance|підтримувати найвищий рівень;build up stamina|розвивати витривалість;sustain an injury|отримати травму;make a comeback|повернутися після невдачі;set a personal best|встановити особистий рекорд;break a record|побити рекорд;gain a competitive edge|отримати конкурентну перевагу;cope with pressure|справлятися з тиском;bounce back from defeat|оговтатися після поразки;keep your composure|зберігати самовладання;stay focused|залишатися зосередженим;give it your all|викластися на повну']];
+$('w1').innerHTML=G.map((g,i)=>`<button data-k="${i}">${g[0]}</button>`).join('');
+$('w1').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('w1').children].forEach(x=>x.classList.toggle('on',x==b));$('w1o').innerHTML=G[b.dataset.k][1].split(';').map(s=>{const[a,u]=s.split('|');return `<div class="fc" tabindex="0" role="button" onclick="this.classList.toggle('f')" onkeydown="if(event.key=='Enter'||event.key==' '){event.preventDefault();this.classList.toggle('f')}"><div><span>${a}</span><span>${u}</span></div></div>`}).join('')});
+$('w1').children[0].click();
+</script>
+</body>
+</html>
